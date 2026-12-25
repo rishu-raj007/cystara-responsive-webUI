@@ -73,6 +73,10 @@ export default function Facility({ cms, navigateTo }) {
               <h2 style={{ fontSize: '2.5rem', color: '#fff', marginBottom: '1rem', fontFamily: 'var(--font-heading)' }}>
                 Shital Pet Industries
               </h2>
+              <p style={{ fontSize: '0.95rem', color: 'var(--color-text-muted)', margin: 0, fontWeight: 300, lineHeight: 1.6 }}>
+                  Industrial Area, Kandra<br />
+                  Bhitia, Jharkhand - 826010
+                </p>
 
               <div style={{
                 height: '2px',
